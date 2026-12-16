@@ -1,0 +1,20 @@
+# how to implement abstract classes in python 
+from abc import ABC, abstractmethod
+class Car(ABC):
+    # these are known as abstract methods and must be implemented in kisi bhi ek child class mai 
+    @abstractmethod
+    def start(self):
+        pass
+    @abstractmethod
+    def stop(self):
+        pass
+
+
+class ElectricCar(Car):
+    def start(self):
+        print("Electric car started")
+    def stop(self):
+        print("Electric car stopped")
+car = ElectricCar()
+car.start()
+car.stop()
